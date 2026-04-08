@@ -1,0 +1,88 @@
+{
+  "gym": {
+    "name": "R FITNESS OLD SCHOOL",
+    "tagline": "Premium Strength Training & Fitness",
+    "phone": "+919136600406",
+    "whatsapp": "919136600406",
+    "email": "info@rfitness.com",
+    "address": {
+      "street": "1st Floor, Pornima Apartment",
+      "landmark": "Opp. Babu Bhai Petrol Pump",
+      "area": "Khopat, Uthalsar",
+      "city": "Thane (W)",
+      "state": "Maharashtra",
+      "postal": "400601",
+      "full": "1st Floor, Pornima Apartment, Opp. Babu Bhai Petrol Pump, Khopat, Thane (W), Maharashtra 400601"
+    },
+    "timings": {
+      "mon_fri": "5:00 AM - 11:00 PM",
+      "saturday": "5:00 AM - 11:00 PM",
+      "sunday": "Closed",
+      "description": "Monday to Saturday: 5 AM to 11 PM"
+    },
+    "googleMaps": "https://www.google.com/maps?um=1&ie=UTF-8&fb=1&gl=in&sa=X&geocode=KVUiaTrauec7MfkJm2-F97AA&daddr=1st+floor,+Purnima+Apartment,+thane+(w,+opposite+to+Babu+Bhai+petrol+pump,+near+MTNL+office,+Uthalsar,+Thane+West,+Thane,+Maharashtra+400601"
+  },
+  "memberships": {
+    "chcf": {
+      "name": "CHCF (Customized Health & Fitness)",
+      "description": "Complete fitness program",
+      "plans": [
+        { "duration": "3 Months", "price": 4000 },
+        { "duration": "6 Months", "price": 5999 },
+        { "duration": "1 Year", "price": 9999 }
+      ]
+    },
+    "wt": {
+      "name": "W.T (Weight Training)",
+      "description": "Dedicated weight training program",
+      "plans": [
+        { "duration": "3 Months", "price": 3000 },
+        { "duration": "6 Months", "price": 5000 },
+        { "duration": "1 Year", "price": 8000 }
+      ]
+    },
+    "cardio": {
+      "name": "Cardio",
+      "description": "Cardio and aerobic training",
+      "plans": [
+        { "duration": "3 Months", "price": 3000 },
+        { "duration": "6 Months", "price": 5000 },
+        { "duration": "1 Year", "price": 8000 }
+      ]
+    }
+  },
+  "services": {
+    "personalTraining": {
+      "name": "Personal Training",
+      "description": "One-on-one coaching with diet plan included",
+      "plans": [
+        { "duration": "1 Month", "price": 6999, "includes": "with diet" },
+        { "duration": "3 Months", "price": 16800, "includes": "with diet" },
+        { "duration": "6 Months", "price": 29999, "includes": "with diet" },
+        { "duration": "1 Year", "price": 55555, "includes": "with diet" }
+      ]
+    },
+    "diet": {
+      "name": "Diet Plans",
+      "description": "Customized nutrition guidance",
+      "plans": [
+        { "duration": "1 Month", "price": 999 },
+        { "duration": "3 Months", "price": 2500 },
+        { "duration": "6 Months", "price": 4500 },
+        { "duration": "1 Year", "price": 7999 }
+      ]
+    },
+    "massage": {
+      "name": "Massage Therapy",
+      "description": "Professional relaxation and recovery",
+      "plans": [
+        { "duration": "1 Session", "price": 700 }
+      ]
+    }
+  },
+  "social": {
+    "instagram": "#",
+    "facebook": "#",
+    "youtube": "#"
+  }
+}

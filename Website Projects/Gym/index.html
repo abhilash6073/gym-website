@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R FITNESS OLD SCHOOL - Premium Gym in Thane | Strength Training</title>
+    <meta name="description" content="Experience premium strength training at R FITNESS OLD SCHOOL. Personal training, customized programs, and professional coaching in Thane. Book your free assessment today.">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/homepage.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+    <div class="container">
+        <div class="header__inner">
+            <div class="logo">
+                <span class="logo__text">R FITNESS</span>
+            </div>
+            <nav class="nav">
+                <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav__list" id="navList">
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#trainers">Trainers</a></li>
+                    <li><a href="#classes">Classes</a></li>
+                    <li><a href="#facilities">Facilities</a></li>
+                    <li><a href="#results">Results</a></li>
+                    <li><a href="/blog.html">Blog</a></li>
+                    <li><a href="/videos.html">Videos</a></li>
+                    <li><a href="/about.html">About</a></li>
+                    <li><a href="/contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="btn btn--primary btn--sm header__cta">Join Now</button>
+        </div>
+    </div>
+</header>
+
+<!-- ============ HERO SEGMENT - CINEMATIC DECK ============ -->
+<section class="hero hero--deck" id="heroSection">
+    <!-- Ambient blurred background video -->
+    <div class="hero__ambient" aria-hidden="true">
+        <video class="hero__ambient-video" muted playsinline loop preload="none"></video>
+    </div>
+
+    <!-- Main deck stage -->
+    <div class="hero__stage" role="region" aria-live="polite">
+        <div class="hero__deck" id="videoDeck">
+            <!-- Card 1 -->
+            <article class="hero__card" data-index="0" data-position="0">
+                <video class="hero__card-video" muted playsinline preload="none" poster="assets/videos/hero-deck-1-poster.jpg">
+                    <source src="assets/videos/hero-deck-1.mp4" type="video/mp4">
+                </video>
+                <div class="hero__card-overlay"></div>
+                <div class="hero__card-label">Torque Station</div>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="hero__card" data-index="1" data-position="1">
+                <video class="hero__card-video" muted playsinline preload="none" poster="assets/videos/hero-deck-2-poster.jpg">
+                    <source src="assets/videos/hero-deck-2.mp4" type="video/mp4">
+                </video>
+                <div class="hero__card-overlay"></div>
+                <div class="hero__card-label">Premium Facility</div>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="hero__card" data-index="2" data-position="2">
+                <video class="hero__card-video" muted playsinline preload="none" poster="assets/videos/hero-deck-3-poster.jpg">
+                    <source src="assets/videos/hero-deck-3.mp4" type="video/mp4">
+                </video>
+                <div class="hero__card-overlay"></div>
+                <div class="hero__card-label">Push Your Limits</div>
+            </article>
+
+            <!-- Card 4 -->
+            <article class="hero__card" data-index="3" data-position="3">
+                <video class="hero__card-video" muted playsinline preload="none" poster="assets/videos/hero-deck-4-poster.jpg">
+                    <source src="assets/videos/hero-deck-4.mp4" type="video/mp4">
+                </video>
+                <div class="hero__card-overlay"></div>
+                <div class="hero__card-label">Hammer Strength</div>
+            </article>
+
+            <!-- Card 5 -->
+            <article class="hero__card" data-index="4" data-position="4">
+                <video class="hero__card-video" muted playsinline preload="none" poster="assets/videos/hero-deck-5-poster.jpg">
+                    <source src="assets/videos/hero-deck-5.mp4" type="video/mp4">
+                </video>
+                <div class="hero__card-overlay"></div>
+                <div class="hero__card-label">Elite Training</div>
+            </article>
+
+            <!-- Card 6 -->
+            <article class="hero__card" data-index="5" data-position="5">
+                <video class="hero__card-video" muted playsinline preload="none" poster="assets/videos/hero-deck-6-poster.jpg">
+                    <source src="assets/videos/hero-deck-6.mp4" type="video/mp4">
+                </video>
+                <div class="hero__card-overlay"></div>
+                <div class="hero__card-label">Life Fitness</div>
+            </article>
+        </div>
+
+        <!-- Navigation arrows -->
+        <button class="hero__nav hero__nav--prev" id="deckPrev" aria-label="Previous video">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+        </button>
+        <button class="hero__nav hero__nav--next" id="deckNext" aria-label="Next video">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+        </button>
+    </div>
+
+    <!-- Progress bars (tablist) -->
+    <div class="hero__progress" role="tablist" aria-label="Video progress">
+        <button class="hero__progress-bar" role="tab" aria-selected="true" aria-controls="hero-card-0">
+            <span class="hero__progress-fill"></span>
+        </button>
+        <button class="hero__progress-bar" role="tab" aria-selected="false" aria-controls="hero-card-1">
+            <span class="hero__progress-fill"></span>
+        </button>
+        <button class="hero__progress-bar" role="tab" aria-selected="false" aria-controls="hero-card-2">
+            <span class="hero__progress-fill"></span>
+        </button>
+        <button class="hero__progress-bar" role="tab" aria-selected="false" aria-controls="hero-card-3">
+            <span class="hero__progress-fill"></span>
+        </button>
+        <button class="hero__progress-bar" role="tab" aria-selected="false" aria-controls="hero-card-4">
+            <span class="hero__progress-fill"></span>
+        </button>
+        <button class="hero__progress-bar" role="tab" aria-selected="false" aria-controls="hero-card-5">
+            <span class="hero__progress-fill"></span>
+        </button>
+    </div>
+
+    <!-- Hero content (headings & CTAs) -->
+    <div class="hero__content">
+        <div class="container">
+            <h1 class="hero__heading">Premium Strength Training & Fitness</h1>
+            <p class="hero__subheading">Expert trainers, personalized coaching, and dedicated strength building programs</p>
+            <div class="hero__ctas">
+                <button class="btn btn--primary">Book Free Assessment</button>
+                <button class="btn btn--outline hero__btn-outline">View Plans</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ TRUST STRIP ============ -->
+<section class="trust-strip">
+    <div class="container">
+        <div class="trust-strip__content">
+            <div class="trust-item fade-in-up">
+                <div class="trust-icon">✓</div>
+                <div>
+                    <p class="trust-metric">10,000+</p>
+                    <p class="trust-label">Lives Transformed</p>
+                </div>
+            </div>
+            <div class="trust-item fade-in-up">
+                <div class="trust-icon">★</div>
+                <div>
+                    <p class="trust-metric">4.9/5</p>
+                    <p class="trust-label">Google Rating</p>
+                </div>
+            </div>
+            <div class="trust-item fade-in-up">
+                <div class="trust-icon">🏆</div>
+                <div>
+                    <p class="trust-metric">Life Fitness</p>
+                    <p class="trust-label">Premium Equipment</p>
+                </div>
+            </div>
+            <div class="trust-item fade-in-up">
+                <div class="trust-icon">👥</div>
+                <div>
+                    <p class="trust-metric">50+</p>
+                    <p class="trust-label">Certified Trainers</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ PREMIUM ONBOARDING ============ -->
+<section class="section onboarding" id="onboarding">
+    <div class="container">
+        <div class="section-header text-center fade-in-up">
+            <h2>Your Premium 30-Day Onboarding Experience</h2>
+            <p class="text-muted">Everything you need to start your transformation journey</p>
+        </div>
+        <div class="grid grid-3">
+            <div class="card fade-in-up">
+                <div class="card-icon">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <path d="M12 6v6l4 2"></path>
+                    </svg>
+                </div>
+                <h3>2 Free PT Sessions</h3>
+                <p>One-on-one guidance from certified trainers to understand your goals and current fitness level.</p>
+            </div>
+            <div class="card fade-in-up">
+                <div class="card-icon">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 2h6a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1z"></path>
+                        <path d="M15 2h6a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1z"></path>
+                        <path d="M3 14h6a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1z"></path>
+                        <path d="M15 14h6a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1z"></path>
+                    </svg>
+                </div>
+                <h3>Diet & Nutrition Plan</h3>
+                <p>Personalized meal planning based on Indian cuisine preferences and your fitness goals.</p>
+            </div>
+            <div class="card fade-in-up">
+                <div class="card-icon">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 3v18h18"></path>
+                        <path d="M18 17V9M12 17v-5m-6 5v-1"></path>
+                    </svg>
+                </div>
+                <h3>Body Composition Analysis</h3>
+                <p>Complete assessment including body fat percentage and biological age measurement.</p>
+            </div>
+            <div class="card fade-in-up">
+                <div class="card-icon">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                        <path d="M16 2v4M8 2v4M3 10h18"></path>
+                    </svg>
+                </div>
+                <h3>30-Day Guidance Plan</h3>
+                <p>Weekly check-ins and workout recommendations tailored to your schedule and goals.</p>
+            </div>
+            <div class="card fade-in-up">
+                <div class="card-icon">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M14 4l-10 10m0-10l10 10M4 4v10a6 6 0 0 0 12 0V4"></path>
+                    </svg>
+                </div>
+                <h3>Form & Technique Training</h3>
+                <p>Learn proper form on all major equipment to maximize results and prevent injuries.</p>
+            </div>
+            <div class="card fade-in-up">
+                <div class="card-icon">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                        <path d="M9 10h.01M13 10h.01M17 10h.01"></path>
+                    </svg>
+                </div>
+                <h3>Premium Member Benefits</h3>
+                <p>Access to exclusive content, priority class booking, and member-only events.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ PRICING PREVIEW ============ -->
+<section class="section pricing-preview" id="pricing">
+    <div class="container">
+        <div class="section-header text-center fade-in-up">
+            <h2>Flexible Membership Plans</h2>
+            <p class="text-muted">Choose the plan that fits your fitness journey</p>
+        </div>
+        <div class="grid grid-3">
+            <div class="card card--pricing fade-in-up">
+                <h3>3-Month Pass</h3>
+                <div class="price">₹4,500<span>/month</span></div>
+                <ul class="pricing-features">
+                    <li>✓ Unlimited gym access</li>
+                    <li>✓ 2 free PT sessions</li>
+                    <li>✓ Group classes included</li>
+                    <li>✓ 1 diet consultation</li>
+                </ul>
+                <button class="btn btn--primary btn--block">Get Started</button>
+            </div>
+            <div class="card card--pricing card--featured fade-in-up">
+                <div class="badge">Most Popular</div>
+                <h3>Annual Membership</h3>
+                <div class="price">₹3,500<span>/month</span></div>
+                <ul class="pricing-features">
+                    <li>✓ Unlimited gym access</li>
+                    <li>✓ 4 free PT sessions</li>
+                    <li>✓ Group classes included</li>
+                    <li>✓ Monthly diet consultation</li>
+                    <li>✓ Premium guest passes</li>
+                </ul>
+                <button class="btn btn--primary btn--block">Claim Offer</button>
+            </div>
+            <div class="card card--pricing fade-in-up">
+                <h3>Premium Plus</h3>
+                <div class="price">₹6,000<span>/month</span></div>
+                <ul class="pricing-features">
+                    <li>✓ All Annual benefits</li>
+                    <li>✓ 8 PT sessions/month</li>
+                    <li>✓ Personal locker</li>
+                    <li>✓ Nutrition coaching</li>
+                    <li>✓ VIP event access</li>
+                </ul>
+                <button class="btn btn--primary btn--block">Unlock Premium</button>
+            </div>
+        </div>
+        <div class="text-center" style="margin-top: var(--space-2xl);">
+            <a href="/pricing.html" class="btn btn--outline">View All Plans & Details</a>
+        </div>
+    </div>
+</section>
+
+<!-- ============ FACILITIES PREVIEW ============ -->
+<section class="section section--alt facilities-preview" id="facilities">
+    <div class="container">
+        <div class="section-header text-center fade-in-up">
+            <h2>World-Class Facilities & Equipment</h2>
+            <p class="text-muted">Premium gym experience designed for serious fitness enthusiasts</p>
+        </div>
+        <div class="facilities-grid">
+            <div class="facility-card fade-in-up">
+                <img src="assets/images/facility-cardio.jpg" alt="Cardio Zone">
+                <h3>Cardio Zone</h3>
+                <p>State-of-the-art cardio equipment with personal screens and entertainment systems.</p>
+            </div>
+            <div class="facility-card fade-in-up">
+                <img src="assets/images/facility-strength.jpg" alt="Strength Training">
+                <h3>Strength Training</h3>
+                <p>Life Fitness and Hammer Strength machines plus complete free weight collection.</p>
+            </div>
+            <div class="facility-card fade-in-up">
+                <img src="assets/images/facility-studio.jpg" alt="Group Studio">
+                <h3>Group Studio</h3>
+                <p>Advanced audio-visual setup for yoga, HIIT, dance, and specialty classes.</p>
+            </div>
+            <div class="facility-card fade-in-up">
+                <img src="assets/images/facility-recovery.jpg" alt="Recovery Zone">
+                <h3>Recovery & Wellness</h3>
+                <p>Sauna, steam, recovery zones, and expert guidance for injury prevention.</p>
+            </div>
+        </div>
+        <div class="text-center" style="margin-top: var(--space-2xl);">
+            <a href="/facilities.html" class="btn btn--primary">Tour the Gym</a>
+        </div>
+    </div>
+</section>
+
+<!-- ============ TRAINERS PREVIEW ============ -->
+<section class="section trainers-preview" id="trainers">
+    <div class="container">
+        <div class="section-header text-center fade-in-up">
+            <h2>Meet Our Expert Trainers</h2>
+            <p class="text-muted">Certified professionals committed to your success</p>
+        </div>
+        <div class="grid grid-4">
+            <div class="trainer-card fade-in-up">
+                <img src="assets/images/trainer-1.jpg" alt="Trainer">
+                <h3>Rajesh Kumar</h3>
+                <p class="specialty">Senior Fitness Coach</p>
+                <p class="bio">15+ years experience, specializes in strength training and senior fitness.</p>
+                <div class="certifications">ACE | ISSA | NASM</div>
+            </div>
+            <div class="trainer-card fade-in-up">
+                <img src="assets/images/trainer-2.jpg" alt="Trainer">
+                <h3>Priya Sharma</h3>
+                <p class="specialty">Nutrition & Wellness Coach</p>
+                <p class="bio">Expert in diet planning and lifestyle transformations for professionals.</p>
+                <div class="certifications">CNS | NFPT</div>
+            </div>
+            <div class="trainer-card fade-in-up">
+                <img src="assets/images/trainer-3.jpg" alt="Trainer">
+                <h3>Arun Patel</h3>
+                <p class="specialty">Hypertrophy Specialist</p>
+                <p class="bio">Muscle building expert with passion for functional fitness and mobility.</p>
+                <div class="certifications">ISSN | ACE</div>
+            </div>
+            <div class="trainer-card fade-in-up">
+                <img src="assets/images/trainer-4.jpg" alt="Trainer">
+                <h3>Neha Desai</h3>
+                <p class="specialty">Yoga & Rehab Specialist</p>
+                <p class="bio">Injury recovery and yoga enthusiast helping members stay pain-free.</p>
+                <div class="certifications">RYT | CSCS</div>
+            </div>
+        </div>
+        <div class="text-center" style="margin-top: var(--space-2xl);">
+            <a href="/trainers.html" class="btn btn--primary">Meet Our Full Team</a>
+        </div>
+    </div>
+</section>
+
+<!-- ============ CLASSES PREVIEW ============ -->
+<section class="section section--alt classes-preview" id="classes">
+    <div class="container">
+        <div class="section-header text-center fade-in-up">
+            <h2>Group Classes for Every Goal</h2>
+            <p class="text-muted">From high-energy HIIT to restorative yoga, find your perfect class</p>
+        </div>
+        <div class="classes-carousel" id="classesCarousel">
+            <div class="class-card fade-in-up">
+                <div class="class-header">
+                    <h3>HIIT Blast</h3>
+                    <span class="intensity-badge high">🔥 High</span>
+                </div>
+                <p>45-minute high-intensity interval training combining cardio and strength.</p>
+                <p class="schedule">Mon, Wed, Fri • 6:00 AM, 6:00 PM</p>
+            </div>
+            <div class="class-card fade-in-up">
+                <div class="class-header">
+                    <h3>Strength Flow</h3>
+                    <span class="intensity-badge medium">⚡ Medium</span>
+                </div>
+                <p>50-minute focused strength training with expert form coaching.</p>
+                <p class="schedule">Tue, Thu • 5:00 PM, 7:00 PM</p>
+            </div>
+            <div class="class-card fade-in-up">
+                <div class="class-header">
+                    <h3>Vinyasa Yoga</h3>
+                    <span class="intensity-badge low">🧘 Low</span>
+                </div>
+                <p>60-minute flowing yoga class for flexibility and mindfulness.</p>
+                <p class="schedule">Daily • 7:00 AM, 5:30 PM</p>
+            </div>
+            <div class="class-card fade-in-up">
+                <div class="class-header">
+                    <h3>Dance Cardio</h3>
+                    <span class="intensity-badge high">🔥 High</span>
+                </div>
+                <p>45-minute fun, music-driven cardio that doesn't feel like exercise.</p>
+                <p class="schedule">Sat • 9:00 AM, 4:00 PM</p>
+            </div>
+        </div>
+        <div class="text-center" style="margin-top: var(--space-2xl);">
+            <a href="/classes.html" class="btn btn--primary">View Full Schedule</a>
+        </div>
+    </div>
+</section>
+
+<!-- ============ REVIEWS CAROUSEL ============ -->
+<section class="section reviews-carousel" id="reviews">
+    <div class="container">
+        <div class="section-header text-center fade-in-up">
+            <h2>Real Reviews from Our Members</h2>
+            <p class="text-muted">See what members say about their experience at R FITNESS</p>
+        </div>
+        <div class="testimonials-grid grid-3">
+            <div class="testimonial-card fade-in-up">
+                <div class="rating">★★★★★</div>
+                <p>"Joined as a complete beginner and the trainers made me feel welcome immediately. The personalized approach during the first 30 days changed everything!"</p>
+                <p class="author">— Amit Gupta, 28 | IT Professional</p>
+            </div>
+            <div class="testimonial-card fade-in-up">
+                <div class="rating">★★★★★</div>
+                <p>"After 50 years, I thought I could never be fit. The senior-friendly programs and supportive staff proved me wrong. I have never felt better!"</p>
+                <p class="author">— Savitri Sharma, 52 | Retired Teacher</p>
+            </div>
+            <div class="testimonial-card fade-in-up">
+                <div class="rating">★★★★★</div>
+                <p>"The nutrition plan actually works with my Indian diet. Lost 8kg in 3 months and kept the muscle. Best decision ever!"</p>
+                <p class="author">— Priya Reddy, 31 | Consultant</p>
+            </div>
+        </div>
+        <div class="text-center" style="margin-top: var(--space-2xl);">
+            <a href="/results.html" class="btn btn--outline">View All Reviews & Transformations</a>
+        </div>
+    </div>
+</section>
+
+<!-- ============ TRANSFORMATIONS ============ -->
+<section class="section section--alt transformations" id="transformations">
+    <div class="container">
+        <div class="section-header text-center fade-in-up">
+            <h2>Real Transformations, Real People</h2>
+            <p class="text-muted">Diverse success stories from our community</p>
+        </div>
+        <div class="grid grid-4">
+            <div class="transformation-card fade-in-up">
+                <img src="assets/images/transformation-1.jpg" alt="Transformation">
+                <h3>Rohit Singh</h3>
+                <p class="transformation-result">Gained 8kg muscle • Built confidence</p>
+                <p>"From skinny to strong in 6 months. The trainers kept me accountable."</p>
+            </div>
+            <div class="transformation-card fade-in-up">
+                <img src="assets/images/transformation-2.jpg" alt="Transformation">
+                <h3>Deepika & Arjun</h3>
+                <p class="transformation-result">Lost 12kg combined • Active lifestyle</p>
+                <p>"Couple goals! We train together and inspire each other daily."</p>
+            </div>
+            <div class="transformation-card fade-in-up">
+                <img src="assets/images/transformation-3.jpg" alt="Transformation">
+                <h3>Kavya Nair</h3>
+                <p class="transformation-result">Lost 15kg • Improved metabolism</p>
+                <p>"Sustainable fitness through proper nutrition and personalized training."</p>
+            </div>
+            <div class="transformation-card fade-in-up">
+                <img src="assets/images/transformation-4.jpg" alt="Transformation">
+                <h3>Vikram Desai</h3>
+                <p class="transformation-result">Age 58 • Pain-free life</p>
+                <p>"Never thought I could exercise at this age. Now I feel 30!"</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ EQUIPMENT HIGHLIGHTS ============ -->
+<section class="section equipment-highlights">
+    <div class="container">
+        <div class="section-header text-center fade-in-up">
+            <h2>Premium Equipment, Expert Guidance</h2>
+            <p class="text-muted">Learn how to use our world-class machines safely and effectively</p>
+        </div>
+        <div class="grid grid-2">
+            <div class="equipment-item fade-in-up">
+                <img src="assets/images/equipment-1.jpg" alt="Life Fitness Machines">
+                <div class="equipment-content">
+                    <h3>Life Fitness Collection</h3>
+                    <p>Industry-leading cardio and strength machines with integrated entertainment and fitness tracking.</p>
+                    <ul>
+                        <li>✓ Advanced ellipticals & treadmills</li>
+                        <li>✓ Leg press & chest machines</li>
+                        <li>✓ Personalized workout programs</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="equipment-item fade-in-up">
+                <img src="assets/images/equipment-2.jpg" alt="Hammer Strength">
+                <div class="equipment-content">
+                    <h3>Hammer Strength Pro</h3>
+                    <p>Premium plate-loaded strength equipment designed for serious muscle builders and athletes.</p>
+                    <ul>
+                        <li>✓ Full body strength machines</li>
+                        <li>✓ Adjustable resistance</li>
+                        <li>✓ Beginner to advanced programming</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ BLOG PREVIEW ============ -->
+<section class="section section--alt blog-preview">
+    <div class="container">
+        <div class="section-header text-center fade-in-up">
+            <h2>Latest from Our Fitness Blog</h2>
+            <p class="text-muted">Expert tips and advice for your fitness journey</p>
+        </div>
+        <div class="grid grid-3">
+            <article class="blog-card fade-in-up">
+                <img src="assets/images/blog-1.jpg" alt="Blog">
+                <div class="blog-meta">
+                    <span class="category">Nutrition</span>
+                    <span class="date">Apr 5, 2026</span>
+                </div>
+                <h3>Indian Diet for Muscle Gain: No Chicken, No Problem</h3>
+                <p>How to build muscle while eating vegetarian Indian food. Complete meal plans included.</p>
+                <a href="/blog.html" class="read-more">Read Article →</a>
+            </article>
+            <article class="blog-card fade-in-up">
+                <img src="assets/images/blog-2.jpg" alt="Blog">
+                <div class="blog-meta">
+                    <span class="category">Training</span>
+                    <span class="date">Apr 2, 2026</span>
+                </div>
+                <h3>Skinny-Fat Solution: Build Muscle, Lose Fat Simultaneously</h3>
+                <p>Why recomposition works better than bulk/cut cycles for beginners and intermediate lifters.</p>
+                <a href="/blog.html" class="read-more">Read Article →</a>
+            </article>
+            <article class="blog-card fade-in-up">
+                <img src="assets/images/blog-3.jpg" alt="Blog">
+                <div class="blog-meta">
+                    <span class="category">Wellness</span>
+                    <span class="date">Mar 30, 2026</span>
+                </div>
+                <h3>Supplements Demystified: What Actually Works</h3>
+                <p>Evidence-based guide to the most effective supplements. No BS, just science.</p>
+                <a href="/blog.html" class="read-more">Read Article →</a>
+            </article>
+        </div>
+        <div class="text-center" style="margin-top: var(--space-2xl);">
+            <a href="/blog.html" class="btn btn--outline">View All Articles</a>
+        </div>
+    </div>
+</section>
+
+<!-- ============ VIDEO LIBRARY PREVIEW ============ -->
+<section class="section videos-preview">
+    <div class="container">
+        <div class="section-header text-center fade-in-up">
+            <h2>Video Library - Learn & Master</h2>
+            <p class="text-muted">Free form tutorials, warm-ups, and expert tips</p>
+        </div>
+        <div class="grid grid-3">
+            <div class="video-card fade-in-up">
+                <div class="video-thumbnail">
+                    <img src="assets/images/video-1.jpg" alt="Video">
+                    <span class="play-icon">▶</span>
+                </div>
+                <h3>Proper Barbell Squat Form</h3>
+                <p>Complete guide to performing squats safely and effectively. 8 min</p>
+                <a href="/videos.html" class="watch-btn">Watch →</a>
+            </div>
+            <div class="video-card fade-in-up">
+                <div class="video-thumbnail">
+                    <img src="assets/images/video-2.jpg" alt="Video">
+                    <span class="play-icon">▶</span>
+                </div>
+                <h3>5-Min Warm-Up Routine</h3>
+                <p>Perfect warm-up before any workout to prepare your body. 5 min</p>
+                <a href="/videos.html" class="watch-btn">Watch →</a>
+            </div>
+            <div class="video-card fade-in-up">
+                <div class="video-thumbnail">
+                    <img src="assets/images/video-3.jpg" alt="Video">
+                    <span class="play-icon">▶</span>
+                </div>
+                <h3>Mobility Work for Desk Workers</h3>
+                <p>Counteract office posture with these mobility exercises. 12 min</p>
+                <a href="/videos.html" class="watch-btn">Watch →</a>
+            </div>
+        </div>
+        <div class="text-center" style="margin-top: var(--space-2xl);">
+            <a href="/videos.html" class="btn btn--outline">Browse Video Library</a>
+        </div>
+    </div>
+</section>
+
+<!-- ============ ABOUT TEASER ============ -->
+<section class="section section--alt about-teaser">
+    <div class="container">
+        <div class="grid grid-2">
+            <div class="about-image fade-in-up">
+                <img src="assets/images/owner-story.jpg" alt="Our Founder">
+            </div>
+            <div class="about-content fade-in-up">
+                <h2>The R FITNESS Story</h2>
+                <p>R FITNESS OLD SCHOOL is dedicated to old-school strength training principles with modern coaching methods. We believe in building real strength through dedicated hard work, proper form, and professional guidance.</p>
+                <p>What started as a passion project has grown into a thriving community of 5,000+ active members, with a reputation for personalized attention and real transformations.</p>
+                <p class="founder-quote">"Our mission isn't just to have a gym. It's to build a supportive community where every member—from beginners to athletes—feels valued and empowered."</p>
+                <a href="/about.html" class="btn btn--primary">Learn Our Full Story</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ FINAL CONVERSION BLOCK ============ -->
+<section class="section final-cta">
+    <div class="container text-center">
+        <h2 class="fade-in-up">Ready to Transform Your Life?</h2>
+        <p class="fade-in-up">Your first assessment is completely free. No commitment, no pressure.</p>
+        <div class="cta-buttons fade-in-up">
+            <button class="btn btn--primary btn--lg">Claim Your Free Assessment</button>
+            <button class="btn btn--whatsapp-solid btn--lg">Chat on WhatsApp</button>
+        </div>
+        <p class="text-muted" style="margin-top: var(--space-lg);">Join 10,000+ transformed members. Limited slots available this month.</p>
+    </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-section">
+                <h3>R FITNESS OLD SCHOOL</h3>
+                <p>Premium gym experience designed for serious fitness enthusiasts in Mumbai.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram">📱</a>
+                    <a href="#" aria-label="Facebook">f</a>
+                    <a href="#" aria-label="YouTube">▶</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="/pricing.html">Pricing</a></li>
+                    <li><a href="/trainers.html">Trainers</a></li>
+                    <li><a href="/classes.html">Classes</a></li>
+                    <li><a href="/facilities.html">Facilities</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="/blog.html">Blog</a></li>
+                    <li><a href="/videos.html">Video Library</a></li>
+                    <li><a href="/results.html">Transformations</a></li>
+                    <li><a href="/about.html">About Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact & Hours</h3>
+                <p>📍 Thane West, Maharashtra 400601</p>
+                <p>📞 +91-91366-00406</p>
+                <p>📧 info@rfitness.com</p>
+                <p class="hours">Mon-Sun: 5:30 AM - 11:00 PM</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 R FITNESS OLD SCHOOL. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Cancellation Policy</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- ============ FLOATING ELEMENTS ============ -->
+<div class="floating-whatsapp" id="floatingWhatsapp" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm3.5-9c.83 0 1.5-.67 1.5-1.5S16.33 8 15.5 8 14 8.67 14 9.5s.67 1.5 1.5 1.5zm-7 0c.83 0 1.5-.67 1.5-1.5S9.33 8 8.5 8 7 8.67 7 9.5 7.67 11 8.5 11zm3.5 6.5c2.33 0 4.31-1.46 5.11-3.5H6.89c.8 2.04 2.78 3.5 5.11 3.5z"/>
+    </svg>
+</div>
+
+<div class="mobile-sticky-cta" id="mobileStickyBar">
+    <div class="grid">
+        <button class="btn btn--primary btn--sm">Join Now</button>
+        <button class="btn btn--whatsapp-solid btn--sm">WhatsApp</button>
+    </div>
+</div>
+
+<!-- Scripts -->
+<script src="assets/js/hero-deck.js" defer></script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>

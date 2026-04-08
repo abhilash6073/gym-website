@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join R FITNESS OLD SCHOOL - Start Your Fitness Journey</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/homepage.css">
+    <style>
+        .join-container {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        .join-form {
+            background: var(--color-bg-surface);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-lg);
+            padding: var(--space-2xl);
+        }
+        .form-group {
+            margin-bottom: var(--space-lg);
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: var(--space-sm);
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: var(--space-md);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-md);
+            font-family: var(--font-body);
+            font-size: 1rem;
+        }
+        .form-group input:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--color-text-primary);
+            box-shadow: 0 0 0 3px rgba(0,0,0,0.05);
+        }
+        .form-divider {
+            text-align: center;
+            margin: var(--space-2xl) 0;
+            position: relative;
+        }
+        .form-divider::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: var(--color-border);
+        }
+        .form-divider span {
+            background: var(--color-bg-surface);
+            padding: 0 var(--space-md);
+            position: relative;
+            color: var(--color-text-secondary);
+            font-size: 0.875rem;
+        }
+        .trust-badges {
+            display: flex;
+            gap: var(--space-md);
+            justify-content: center;
+            margin-top: var(--space-2xl);
+            padding-top: var(--space-lg);
+            border-top: 1px solid var(--color-border);
+        }
+        .badge {
+            text-align: center;
+            font-size: 0.75rem;
+        }
+        .badge-icon {
+            font-size: 1.5rem;
+            margin-bottom: var(--space-xs);
+        }
+    </style>
+</head>
+<body>
+
+<header class="header" id="header">
+    <div class="container">
+        <div class="header__inner">
+            <div class="logo"><span class="logo__text">R FITNESS</span></div>
+            <nav class="nav">
+                <button class="nav__toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+                <ul class="nav__list" id="navList">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="trainers.html">Trainers</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+</header>
+
+<section class="hero" style="margin-top: 70px; height: 500px; background: linear-gradient(135deg, var(--color-bg-main) 0%, var(--color-bg-alt) 100%); display: flex; align-items: center;">
+    <div class="hero__content">
+        <div class="container">
+            <h1 class="hero__heading fade-in-up text-center" style="color: var(--color-text-primary);">Ready to Transform?</h1>
+            <p class="hero__subheading fade-in-up text-center" style="color: var(--color-text-secondary);">Start with your free assessment. No commitment, no pressure.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="join-container fade-in-up">
+            <form class="join-form" onsubmit="handleJoinSubmit(event)">
+                <h2 style="text-align: center; margin-bottom: var(--space-2xl);">Claim Your Free Assessment</h2>
+
+                <div class="form-group">
+                    <label for="fullname">Full Name *</label>
+                    <input type="text" id="fullname" name="fullname" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="goal">Primary Fitness Goal *</label>
+                    <select id="goal" name="goal" required>
+                        <option value="">Select a goal</option>
+                        <option value="weight-loss">Weight Loss</option>
+                        <option value="muscle-gain">Build Muscle</option>
+                        <option value="general-fitness">General Fitness</option>
+                        <option value="mobility">Improve Mobility</option>
+                        <option value="athletic">Athletic Performance</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="experience">Experience Level *</label>
+                    <select id="experience" name="experience" required>
+                        <option value="">Select level</option>
+                        <option value="beginner">Beginner (Never trained)</option>
+                        <option value="some">Some Experience (1-2 years)</option>
+                        <option value="intermediate">Intermediate (2-5 years)</option>
+                        <option value="advanced">Advanced (5+ years)</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn--primary" style="width: 100%; padding: 1.25rem; font-size: 1.1rem;">Book Your Free Assessment</button>
+
+                <div class="form-divider">
+                    <span>or</span>
+                </div>
+
+                <button type="button" class="btn btn--whatsapp-solid" style="width: 100%; padding: 1.25rem; font-size: 1.1rem;" onclick="openWhatsApp()">Chat on WhatsApp</button>
+
+                <div class="trust-badges">
+                    <div class="badge">
+                        <div class="badge-icon">✓</div>
+                        <div>No Card Needed</div>
+                    </div>
+                    <div class="badge">
+                        <div class="badge-icon">🔒</div>
+                        <div>Private Assessment</div>
+                    </div>
+                    <div class="badge">
+                        <div class="badge-icon">⚡</div>
+                        <div>30 Min Session</div>
+                    </div>
+                </div>
+            </form>
+
+            <div style="margin-top: var(--space-2xl); text-align: center;">
+                <p style="color: var(--color-text-secondary); font-size: 0.9rem;">
+                    By submitting this form, you agree to our <a href="#" style="color: var(--color-text-primary); text-decoration: underline;">Privacy Policy</a> and <a href="#" style="color: var(--color-text-primary); text-decoration: underline;">Terms of Service</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section section--alt">
+    <div class="container">
+        <div class="section-header text-center fade-in-up">
+            <h2>What to Expect</h2>
+            <p class="text-muted">Your free assessment includes:</p>
+        </div>
+
+        <div class="grid grid-3">
+            <div class="card fade-in-up">
+                <div class="card-icon">📏</div>
+                <h3>Body Composition Analysis</h3>
+                <p>Complete assessment of your current fitness level and body metrics.</p>
+            </div>
+            <div class="card fade-in-up">
+                <div class="card-icon">🎯</div>
+                <h3>Goal Consultation</h3>
+                <p>Understand your fitness goals and create a personalized plan.</p>
+            </div>
+            <div class="card fade-in-up">
+                <div class="card-icon">📋</div>
+                <h3>30-Day Roadmap</h3>
+                <p>Get your first month of guidance and workout recommendations.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer" style="margin-top: var(--space-2xl);">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-section">
+                <h3>R FITNESS OLD SCHOOL</h3>
+                <p>Premium strength training in Thane.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>📍 Thane (W), Maharashtra 400601</p>
+                <p>📞 +91-91366-00406</p>
+                <p>📧 info@rfitness.com</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<div class="floating-whatsapp" id="floatingWhatsapp"></div>
+
+<script>
+function handleJoinSubmit(event) {
+    event.preventDefault();
+    const name = document.getElementById('fullname').value;
+    const email = document.getElementById('email').value;
+    const phone = document.getElementById('phone').value;
+    const goal = document.getElementById('goal').value;
+
+    alert(`Thank you, ${name}! We'll contact you soon to schedule your free assessment.`);
+    event.target.reset();
+}
+
+function openWhatsApp() {
+    const phone = '+919136600406';
+    const message = encodeURIComponent('Hi! I\'m interested in starting my fitness journey at R FITNESS OLD SCHOOL. Can you help me get started?');
+    const url = `https://wa.me/${phone.replace(/\D/g, '')}?text=${message}`;
+    window.open(url, '_blank');
+}
+</script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
